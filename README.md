@@ -75,19 +75,19 @@ I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and
 <table>
   <tr>
     <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="48" height="48"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48"/>
       <br><sub><b>React</b></sub>
     </td>
     <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js"/>
       <br><sub><b>Next.js</b></sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="48" height="48"/>
+  <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48"/>
       <br><sub><b>JavaScript</b></sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="48" height="48"/>
+   <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48"/>
       <br><sub><b>TypeScript</b></sub>
     </td>
     <td align="center" width="96">
@@ -119,8 +119,8 @@ I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and
       <img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express"/>
       <br><sub><b>Express</b></sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/django-icon.svg" alt="Django" width="48" height="48"/>
+   <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="Django" width="48" height="48"/>
       <br><sub><b>Django</b></sub>
     </td>
     <td align="center" width="96">
@@ -135,8 +135,8 @@ I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and
       <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"/>
       <br><sub><b>PostgreSQL</b></sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="48" height="48"/>
+   <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48"/>
       <br><sub><b>MySQL</b></sub>
     </td>
     <td align="center" width="96">
@@ -152,8 +152,8 @@ I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="48" height="48"/>
+   <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48"/>
       <br><sub><b>Python</b></sub>
     </td>
     <td align="center" width="96">
@@ -180,8 +180,8 @@ I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and
       <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="OpenCV" width="48" height="48"/>
       <br><sub><b>OpenCV</b></sub>
     </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=jupyter" width="48" height="48" alt="Jupyter"/>
+   <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="48" height="48"/>
       <br><sub><b>Jupyter</b></sub>
     </td>
   </tr>
@@ -193,8 +193,8 @@ I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="96">
-      <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="48" height="48"/>
+  <td align="center" width="96">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="48" height="48"/>
       <br><sub><b>AWS</b></sub>
     </td>
     <td align="center" width="96">
