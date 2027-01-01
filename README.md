@@ -32,11 +32,9 @@
 
 <img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding"/>
 
-I'm **Sanjay Kumar Shukla** — a full stack developer based in India, focused on building practical and scalable web applications.
+I'm **Sanjay**, a **Software Engineer** based in India, focused on scalable systems, **AI/ML**, **DevOps**, and **Cloud Infrastructure**.
 
-I work primarily with the **MERN stack** and **Next.js**, and I'm actively expanding into **DevOps/Cloud infrastructure** and **applied machine learning**. I enjoy solving problems end-to-end: from designing REST APIs and deploying containerized services to training ML models on real-world data.
-
-I write about what I learn on [Medium](https://medium.com/@sanjayshukla9589) and practice DSA on [LeetCode](https://leetcode.com/sanjay10_dev/).
+🏆 **Multiple Hackathon Winner** | Passionate about solving real-world problems through technology.
 
 <div align="center">
   <img width="100%" src="assets/animated-line.svg" alt="Animated Divider"/>
